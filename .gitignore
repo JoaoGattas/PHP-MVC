@@ -1,0 +1,6 @@
+#config.php
+#environment.php
+#.htaccess
+#vendor/
+#error_bd.log
+node_modules
